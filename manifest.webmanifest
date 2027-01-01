@@ -1,9 +1,9 @@
 {
  "name": "Alencar",
  "short_name": "Alencar",
- "id": "/painel/",
- "start_url": "/painel/",
- "scope": "/painel/",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
  "display": "standalone",
  "background_color": "#f4f6fb",
  "theme_color": "#1a478d",
